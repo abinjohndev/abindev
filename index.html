@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abin John | 3D Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">ABIN<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="container section-padding">
+        <div class="hero-layout">
+            <div class="hero-text">
+                <h1>Crafting <br><span>Digital</span> Realities</h1>
+                <p>Hi, I'm Abin John. A passionate Software Engineer & Web Developer turning complex problems into elegant, interactive experiences.</p>
+                <a href="#projects" class="btn btn-glow">Explore My Work</a>
+            </div>
+            
+            <div class="scene">
+                <div class="profile-container object-3d js-tilt">
+                    <div class="profile-backdrop"></div>
+                    <img src="2026-03-28 17.57.45.jpg" alt="Abin John" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container section-padding">
+        <h2 class="section-title">Tech <span>Arsenal</span></h2>
+        <div class="skills-container">
+            <div class="skill-badge"><i class="fab fa-html5"></i> HTML5</div>
+            <div class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3 & 3D Animations</div>
+            <div class="skill-badge"><i class="fab fa-js"></i> JavaScript ES6+</div>
+            <div class="skill-badge"><i class="fab fa-react"></i> React.js Concept</div>
+            <div class="skill-badge"><i class="fab fa-python"></i> Python</div>
+            <div class="skill-badge"><i class="fas fa-database"></i> SQL Basics</div>
+            <div class="skill-badge"><i class="fab fa-git-alt"></i> Git / GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects" class="container section-padding">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+            
+            <div class="scene">
+                <div class="project-card object-3d js-tilt">
+                    <div class="project-img-wrapper">
+                        <img src="abin.png" alt="Whisk Dessert App">
+                    </div>
+                    <div class="project-info">
+                        <h3>Whisk Discovery UI</h3>
+                        <p>A high-fidelity concept layout designed for discovering artisan desserts. Focuses on visual hierarchy and immersive imagery.</p>
+                        <div class="tech-stack">
+                            <span>UI Design</span>
+                            <span>CSS Flexbox</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scene">
+                <div class="project-card object-3d js-tilt">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800" alt="Code">
+                    </div>
+                    <div class="project-info">
+                        <h3>System Analytics Dashboard</h3>
+                        <p>A data visualization dashboard built to track metrics and user engagement in real-time using modern chart libraries.</p>
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>Chart.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="container section-padding">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <div class="contact-box">
+            <i class="fas fa-paper-plane" style="font-size: 3rem; color: var(--text-dim);"></i>
+            <h3 style="margin-top: 20px; font-size: 1.8rem;">Ready to build something?</h3>
+            <p style="color: var(--text-dim); margin-top: 10px;">I'm currently looking for new opportunities and my inbox is always open.</p>
+            <a href="mailto:abinjohn2004@gmail.com" class="contact-email">abinjohn2004@gmail.com</a>
+            
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/abin-john-036888272" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/abinjohndev" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/hey.abinn?igsh=c2c4aXR0cXVzcWN5" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <div class="floating-chat-widget">
+        <button id="chat-toggle-btn" class="chat-toggle-btn">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <h4>Direct Message</h4>
+                <button id="chat-close-btn" class="chat-close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body">
+                <form id="dm-form">
+                    <input type="text" id="dm-name" placeholder="Your Name" required>
+                    <input type="email" id="dm-email" placeholder="Your Email" required>
+                    <textarea id="dm-message" placeholder="How can I help you?" required></textarea>
+                    <button type="submit" class="btn btn-glow" style="width: 100%; padding: 10px; font-size: 0.9rem;">Send Message</button>
+                </form>
+                <div id="dm-success" class="dm-success" style="display: none;">
+                    <i class="fas fa-check-circle"></i> Message sent successfully!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
